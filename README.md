@@ -77,6 +77,5 @@ Have a website, web app, backend or automation project in mind? I'd love to hear
 
 - 📧 **Email:** [manhilqamar@gmail.com](mailto:manhilqamar@gmail.com)
 - 💼 **LinkedIn:** [Manahil Qamar](https://www.linkedin.com/in/manahil-qamar-41bb45323)
-- 🌐 **Portfolio:** [manahill-portfolio.vercel.app](https://manahill-portfolio.vercel.app/)
-
+- 
 <p align="center"><i>Let's build something reliable together.</i></p>
